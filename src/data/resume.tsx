@@ -27,7 +27,7 @@ skills: [
   { name: "Graphic Design & Visual Branding", icon: null },
   { name: "Video Editing", icon: null },
   { name: "Content Strategy & Planning", icon: null },
-  { name: "Social Media Management", icon: null },
+  { name: "Social Media Specialist", icon: null },
   { name: "AI-Assisted Design Workflow", icon: null },
   { name: "Photography & Videography", icon: null },
   { name: "UI Design", icon: null },
@@ -83,12 +83,12 @@ skills: [
       href: "#",
       badges: [],
       location: "Bandung, Jawa Barat",
-      title: "Creative Editor & Designer", //[cite: 1]
+      title: "Editor & Social Media Specialist", //[cite: 1]
       logoUrl: "CVARSA-LOGO.png",
       start: "Januari 2026", //[cite: 1]
       end: "Sekarang", //[cite: 1]
       description:
-        "Mengelola konsistensi identitas visual dan estetika brand di seluruh platform e-commerce dan media sosial untuk 3 brand (Latela Hijab, Hamst Official, Camcam Baby). Menyusun timeline konten harian, mingguan, dan bulanan, mengimplementasikan AI-assisted design workflow, serta merancang aset overlay kustom untuk TikTok Live.", //[cite: 1]
+        "Berperan sebagai Social Media Specialist dan Editor yang bertanggung jawab atas strategi konten serta konsistensi identitas visual @latelahijab di seluruh kanal media sosial dan e-commerce. Merancang kalender konten terstruktur (harian, mingguan, hingga bulanan), mengeksekusi proses editing foto dan video untuk menjaga standar estetika brand.", //[cite: 1]
     },
     {
       company: "Yayasan Mutiara Titipan Illahi", //[cite: 1]
